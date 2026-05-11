@@ -1,0 +1,14 @@
+# dependencias
+node_modules/
+
+# configuracoes e credenciais
+.env
+
+# sessao do whatsapp
+auth_info/
+
+# conversas exportadas
+chats/
+
+# logs
+*.log
