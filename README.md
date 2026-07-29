@@ -24,9 +24,9 @@ Responde mensagens no WhatsApp aprendendo o estilo de escrita de cada contato. S
 
 Voce vai precisar de:
 
-1. **Node.js 18 ou superior** — [nodejs.org](https://nodejs.org)
-2. **Git** — [git-scm.com](https://git-scm.com)
-3. **Chave da API Groq** (gratuita) — acesse [console.groq.com](https://console.groq.com), crie uma conta e gere uma chave em *API Keys*
+1. **Node.js 18 ou superior**: [nodejs.org](https://nodejs.org)
+2. **Git**: [git-scm.com](https://git-scm.com)
+3. **Chave da API Groq** (gratuita): acesse [console.groq.com](https://console.groq.com), crie uma conta e gere uma chave em *API Keys*
 
 ---
 
@@ -90,7 +90,7 @@ npm run dev
 
 ## Adicionando numeros em tempo real
 
-Voce pode editar `ALLOWED_NUMBERS` no `.env` enquanto o programa esta rodando — ele recarrega automaticamente sem precisar reiniciar.
+Voce pode editar `ALLOWED_NUMBERS` no `.env` enquanto o programa esta rodando; ele recarrega automaticamente sem precisar reiniciar.
 
 ---
 
@@ -128,7 +128,7 @@ Se aparecer no terminal:
 
 Significa que aquele numero tentou enviar mensagem mas nao esta na lista. Copie o valor apos `ALLOWED_NUMBERS:` e adicione ao `.env`.
 
-> O WhatsApp usa IDs internos em alguns casos, entao o numero exibido pode ser diferente do numero real formatado — use sempre o valor que aparece apos `ALLOWED_NUMBERS:`.
+> O WhatsApp usa IDs internos em alguns casos, entao o numero exibido pode ser diferente do numero real formatado; use sempre o valor que aparece apos `ALLOWED_NUMBERS:`.
 
 ---
 
